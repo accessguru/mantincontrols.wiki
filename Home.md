@@ -21,18 +21,16 @@ This project was created as an alternative to providing feedback to the user wit
 
 The second control in this library is a "Help Balloon". The intent is to put next to a control and when the user hovers over, it will display some helpful text, then fade away.
 
-
-
-
-
-
+![](https://raw.githubusercontent.com/accessguru/mantincontrols/master/docs/Home_info.png)
+![](https://raw.githubusercontent.com/accessguru/mantincontrols/master/docs/Home_help.png)
+![](https://raw.githubusercontent.com/accessguru/mantincontrols/master/docs/Home_warning.png)
 
 The new EnumComboBox allows you to directly bind an enum.
 
- 
+ ![](https://raw.githubusercontent.com/accessguru/mantincontrols/master/docs/Home_EnumComboBox.png)
 
 ### XAML:
 
 `<enumComboBox:EnumComboBox EnumType="{x:Type demoApplication:Status}" SelectedValue="{Binding Status}" />`
 
-I've also included a simple demo application that that shows how to use the library which is available in the "Source Code" tab.
+I've also included a simple demo application that that shows how to use the library which is available [here](https://github.com/accessguru/mantincontrols/tree/TestApplication/Trunk).

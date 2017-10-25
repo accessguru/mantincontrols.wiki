@@ -17,7 +17,7 @@ If you like this project, please donate to keep the project progressing.
 
 This project was created as an alternative to providing feedback to the user without a message box. I choose to do so by creating "Toast" that popup on the bottom of the screen, stack and fade away.
 
-
+![Toast](mantincontrols/docs/Home_Toast.png)
 
 The second control in this library is a "Help Balloon". The intent is to put next to a control and when the user hovers over, it will display some helpful text, then fade away.
 
@@ -31,8 +31,8 @@ The new EnumComboBox allows you to directly bind an enum.
 
  
 
-XAML:
+### XAML:
 
-<enumComboBox:EnumComboBox EnumType="{x:Type demoApplication:Status}" SelectedValue="{Binding Status}" />
+`<enumComboBox:EnumComboBox EnumType="{x:Type demoApplication:Status}" SelectedValue="{Binding Status}" />`
 
 I've also included a simple demo application that that shows how to use the library which is available in the "Source Code" tab.

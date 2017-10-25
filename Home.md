@@ -17,7 +17,7 @@ If you like this project, please donate to keep the project progressing.
 
 This project was created as an alternative to providing feedback to the user without a message box. I choose to do so by creating "Toast" that popup on the bottom of the screen, stack and fade away.
 
-![Toast](mantincontrols/docs/Home_Toast.png)
+![Toast](https://raw.githubusercontent.com/accessguru/mantincontrols/master/docs/Home_Toast.png)
 
 The second control in this library is a "Help Balloon". The intent is to put next to a control and when the user hovers over, it will display some helpful text, then fade away.
 

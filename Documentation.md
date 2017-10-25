@@ -1,6 +1,6 @@
 ### Use the included "Demo Application" for details on features and code example.  The Notification controls includes the following:
 * Help Balloon
-  *  MVVM Support.
+  * MVVM Support.
   * Has two types, "Help" and "Information".  Each has its own icon and color scheme.
   * Recognizes multiple screen boundaries and will react accordingly.
   * Properties:
@@ -23,36 +23,35 @@
     * XAML Tag
       * `<Notification:HelpBalloon Caption="{Binding HelpText}" BalloonType="{Binding BalloonType}" MaxHeight="{Binding MaxHeight}"/>`
 
-* *Toast Popup*
-** Loads in the bottom right of the screen.
-** Uses animation to fade in and fade out.
-** Opacity remains at 1 while mouse over
-** The height auto sizes to the content.
-** Toast will stack on top of each other and will stack left if they reach the top of the screen.
-** As the toast close, they will fall to the bottom of the screen.
-** Has a close button (raises event).
-** Will fade out after a couple of seconds.
-** If the user mouses over the window, the opacity will return to 1.
-** Windows closes when opacity reaches 0.
-** Constructors accept:
-*** Title - Title of your pop up.
-*** Text - Content of the message to the user.  Also includes the ability to pass in a List<Inline> for rich text.
-*** Hyperlink - (Optional) Text to display as a hyperlink (raises event when clicked.
-*** Ability to override the image.
-*** Notification Types:
-**** Information
-**** Warning
-**** Error
-** Other Properties:
-*** FontColor
-*** BorderBrush
-*** Background
-*** MaxToast
-** Code Example:
-*** {{
-            // This example shows how to register the available events
+* Toast Popup
+  * Loads in the bottom right of the screen.
+  * Uses animation to fade in and fade out.
+  * Opacity remains at 1 while mouse over
+  * The height auto sizes to the content.
+  * Toast will stack on top of each other and will stack left if they reach the top of the screen.
+  * As the toast close, they will fall to the bottom of the screen.
+  * Has a close button (raises event).
+  * Will fade out after a couple of seconds.
+  * If the user mouses over the window, the opacity will return to 1.
+  * Windows closes when opacity reaches 0.
+  * Constructors accept:
+    * Title - Title of your pop up.
+    * Text - Content of the message to the user.  Also includes the ability to pass in a List<Inline> for rich text.
+    * Hyperlink - (Optional) Text to display as a hyperlink (raises event when clicked.
+    * Ability to override the image.
+    * Notification Types:
+      * Information 
+      * Warning
+      * Error
+  * Other Properties:
+    * FontColor
+    * BorderBrush
+    * Background
+    * MaxToast
+  * Code Example:
+    *       // This example shows how to register the available events
             var toast = new ToastPopUp(
-                "My Title",
+                "My Title",`
                 "This is the main content.",
                 "Click this Hyperlink",
                 NotificationType.Information);
@@ -66,7 +65,7 @@
             // Passing rich text as inlines and overrides the image.
             var inlines = new List<Inline>();
             inlines.Add(new Run() { Text = "This is the first line of my main content." });
-            inlines.Add(new Run() { Text = Environment.NewLine });
+            inlines.Add(new Run() { Text = Environment.NewLine });`
             inlines.Add(new Run("This text will be italic.") { FontStyle = FontStyles.Italic });
 
             new ToastPopUp(title, inlines, HyperLinkText, Properties.Resources.data_disk.ToBitmapImage());
@@ -78,4 +77,3 @@
                 BorderBrush = new SolidColorBrush(Color.FromRgb(0, 0, 0)),
                 FontColor = new SolidColorBrush(Color.FromArgb(255, 255, 255, 255))
             }.Show();
-}}

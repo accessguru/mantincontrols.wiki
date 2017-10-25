@@ -13,7 +13,7 @@ https://www.nuget.org/packages/Mantin.Controls.Wpf.EnumComboBox
 
 If you like this project, please donate to keep the project progressing.
 
-
+![Donate](http://www.wpftutorial.net/images/donate.gif)
 
 This project was created as an alternative to providing feedback to the user without a message box. I choose to do so by creating "Toast" that popup on the bottom of the screen, stack and fade away.
 
